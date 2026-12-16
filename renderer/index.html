@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>TurboDL</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>⚡ TurboDL</h1>
+  <div class="actions">
+    <button id="addBtn" class="primary">+ إضافة رابط</button>
+    <button id="setBtn">⚙ الإعدادات</button>
+  </div>
+  <div id="totalSpeed">0 B/s</div>
+</header>
+<main id="list"></main>
+<div id="empty">مفيش تحميلات لسه. دوس "إضافة رابط" أو حمّل من كروم بعد تثبيت الإضافة.</div>
+
+<div class="modal" id="addModal"><div class="box">
+  <h3>إضافة روابط</h3>
+  <textarea id="urls" rows="6" placeholder="الصق رابط أو أكتر (رابط في كل سطر)" dir="ltr"></textarea>
+  <div class="row"><button id="addOk" class="primary">ابدأ التحميل</button><button data-close>إلغاء</button></div>
+</div></div>
+
+<div class="modal" id="setModal"><div class="box">
+  <h3>الإعدادات</h3>
+  <label>فولدر التحميل</label>
+  <div class="row"><input id="dirInput" readonly dir="ltr"><button id="pickDir">تغيير</button></div>
+  <label>عدد الاتصالات للملف الواحد</label>
+  <select id="conn"><option>4</option><option>8</option><option>16</option><option>32</option></select>
+  <label>أقصى عدد تحميلات في نفس الوقت</label>
+  <select id="maxc"><option>1</option><option>2</option><option>3</option><option>5</option><option>8</option></select>
+  <div class="row"><button id="setOk" class="primary">حفظ</button><button data-close>إغلاق</button></div>
+</div></div>
+<script src="renderer.js"></script>
+</body>
+</html>

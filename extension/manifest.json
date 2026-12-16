@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "TurboDL Integration",
+  "version": "1.0",
+  "description": "يحوّل تحميلات كروم إلى برنامج TurboDL السريع",
+  "permissions": ["downloads", "cookies", "contextMenus", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "TurboDL: اضغط للتشغيل/الإيقاف" }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "turbodl",
+  "version": "1.0.0",
+  "description": "TurboDL - fast multi-connection download manager",
+  "main": "main.js",
+  "author": "TurboDL",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win --x64 --publish never"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.turbodl.app",
+    "productName": "TurboDL",
+    "files": ["main.js", "preload.js", "downloader.js", "renderer/**/*"],
+    "win": { "target": ["nsis", "portable"] },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true }
+  }
+}

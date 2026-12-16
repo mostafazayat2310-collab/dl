@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Segoe UI,Tahoma,Arial,sans-serif;background:#14161c;color:#e8eaf0;height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;gap:16px;padding:12px 18px;background:#1b1e27;border-bottom:1px solid #2a2e3b}
+header h1{margin:0;font-size:20px}
+.actions{display:flex;gap:8px;flex:1}
+#totalSpeed{font-weight:600;color:#4ade80;direction:ltr}
+button{background:#272b38;color:#e8eaf0;border:1px solid #343949;border-radius:8px;padding:7px 14px;cursor:pointer;font-family:inherit;font-size:13px}
+button:hover{background:#31364a}
+button.primary{background:#3b82f6;border-color:#3b82f6;color:#fff}
+button.primary:hover{background:#2f6fdb}
+main{flex:1;overflow:auto;padding:14px 18px;display:flex;flex-direction:column;gap:10px}
+#empty{text-align:center;color:#7d8499;padding:40px}
+.item{background:#1b1e27;border:1px solid #2a2e3b;border-radius:10px;padding:12px 14px}
+.top{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.name{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;direction:ltr;text-align:right;flex:1}
+.btns{display:flex;gap:6px}
+.btns button{padding:4px 10px}
+.bar{height:8px;background:#2a2e3b;border-radius:6px;margin:10px 0 6px;overflow:hidden}
+.fill{height:100%;width:0;background:linear-gradient(90deg,#3b82f6,#22d3ee);transition:width .3s}
+.done .fill{background:#4ade80}
+.error .fill{background:#ef4444}
+.paused .fill{background:#f59e0b}
+.info{display:flex;gap:16px;font-size:12px;color:#9aa1b5;flex-wrap:wrap}
+.info span{direction:ltr}
+.info .st{direction:rtl;color:#cbd2e6}
+.modal{position:fixed;inset:0;background:#000a;display:none;align-items:center;justify-content:center}
+.modal.show{display:flex}
+.box{background:#1b1e27;border:1px solid #343949;border-radius:12px;padding:18px;width:min(480px,92vw);display:flex;flex-direction:column;gap:10px}
+.box h3{margin:0}
+textarea,input,select{background:#14161c;color:#e8eaf0;border:1px solid #343949;border-radius:8px;padding:8px;font-family:inherit;width:100%}
+.row{display:flex;gap:8px}
+label{font-size:12px;color:#9aa1b5}
